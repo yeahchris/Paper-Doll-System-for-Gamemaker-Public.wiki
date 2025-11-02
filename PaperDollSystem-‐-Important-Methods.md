@@ -17,17 +17,6 @@ Applies a previously created template to the paper doll system.
 
 ---
 
-## .GetFrame()
-**Parameters:**  
-- **_framenum** (integer) — The frame number.  
-
-Takes in a frame number (counted left to right, top to bottom) and returns the X and Y coordinates (in frames) for that frame.  Typically does not need to be called manually.
-
-
-
-
-
----
 
 ## .AddSprite() 
 **Parameters:**  
@@ -35,6 +24,21 @@ Takes in a frame number (counted left to right, top to bottom) and returns the X
 
 Adds a new sprite for the paper doll system to draw on top of all existing sprites.  
 
+---
+
+## .RemoveSprite()  
+**Parameters:**  
+- **_sprite** (asset) — The sprite to remove.  
+
+Removes the first instance of a given sprite and deletes its slot. Use if you're not using static indexes for paper doll layers.  
+
+---
+
+## .ContainsSprite()
+**Parameters:**  
+- **_sprite** (asset) — The sprite to check.  
+
+Returns true if the specified sprite is already being drawn by the paper doll system.  
 
 
 ---
@@ -46,8 +50,40 @@ Adds a new sprite for the paper doll system to draw on top of all existing sprit
 
 Adds a sprite at a specified index for the paper doll system to draw. Sprites at higher indexes will be drawn on top of sprites at lower indexes. Will overwrite an existing sprite at that index if it is already in use. Useful if you want pre-defined equipment "slots."  
 
+---
+
+## .ClearSpriteAtIndex()  
+**Parameters:**  
+- **_index** (integer) — The index to clear.  
+
+Clears the sprite at a given index without deleting the slot. Use this if you are using index-based slots for paper doll layers.  
 
 ---
+
+## .GetSpriteAtIndex()
+**Parameters:**  
+- **_index** (integer) — The index to check. Returns 0 for an empty slot, undefined if the slot exceeds array length.  
+
+Returns the sprite at a given index.  
+
+
+---
+
+## .SetShake()
+**Parameters:**  
+- **_bool** (boolean) — True to enable shake, False to disable it.  
+
+Used to toggle the shake effect.  
+
+---
+
+## .GetShake()  
+
+Returns true if the shake effect is currently enabled, false if it is not.  
+
+
+---
+
 
 ## .SetShakeMagnitude()
 **Parameters:**  
@@ -65,41 +101,12 @@ Sets the magnitude of the shake effect that will be used when the SetShake metho
 
 Returns the current magnitude of the shake effect.  
 
-
 ---
 
-## .SetShake()
-**Parameters:**  
-- **_bool** (boolean) — True to enable shake, False to disable it.  
 
-Used to toggle the shake effect.  
+## .GetCurrentAnimation()  
 
-
-
----
-
-## .GetShake()  
-
-Returns true if the shake effect is currently enabled, false if it is not.  
-
-
----
-
-## .ClearSpriteAtIndex()  
-**Parameters:**  
-- **_index** (integer) — The index to clear.  
-
-Clears the sprite at a given index without deleting the slot. Use this if you are using index-based slots for paper doll layers.  
-
-
-
----
-
-## .RemoveSprite()  
-**Parameters:**  
-- **_sprite** (asset) — The sprite to remove.  
-
-Removes the first instance of a given sprite and deletes its slot. Use if you're not using static indexes for paper doll layers.  
+Returns the current animation number.  
 
 
 ---
@@ -113,23 +120,6 @@ Takes in an animation number (enumerator) and returns the name of that animation
 
 ---
 
-## .ContainsSprite()
-**Parameters:**  
-- **_sprite** (asset) — The sprite to check.  
-
-Returns true if the specified sprite is already being drawn by the paper doll system.  
-
-
----
-
-## .GetSpriteAtIndex()
-**Parameters:**  
-- **_index** (integer) — The index to check. Returns 0 for an empty slot, undefined if the slot exceeds array length.  
-
-Returns the sprite at a given index.  
-
-
----
 
 ## .SetAnimation()
 **Parameters:**  
@@ -192,13 +182,6 @@ Returns true on the frame when the animation completes if the current animation 
 
 ---
 
-## .GetCurrentFrame()  
-
-Returns the current frame of the current animation as an integer.  
-
-
----
-
 ## .Animate()  
 
 Animates the paper doll system. Should be called once per frame to animate.  
@@ -210,51 +193,12 @@ Animates the paper doll system. Should be called once per frame to animate.
 **Parameters:**  
 - **_frame** (real) — The frame number to set as current.  
 
-Sets the current frame of the current animation to the specified frame.  
+Sets the __currentframe (equivalent to image_index for the paper doll system) to the specified number.  
 
 
 ---
 
-## .MillisecondstoGameFrames()  
-**Parameters:**  
-- **_milliseconds** (real) — The duration in milliseconds to convert.  
 
-Converts milliseconds to game frames. Used internally by the paper doll system when using templates that time animations in milliseconds. Typically does not need to be called manually.
-
-
-
----
-
-## .GetCurrentAnimation()  
-
-Returns the current animation number.  
-
-
----
-
-## .GetAnimationStruct()  
-**Parameters:**  
-_animation  
-
-Returns the current animation’s struct.
-
-**Parameter Details:**  
-- **_animation** (real) — The animation number.  
-
-
----
-
-## .FrameCoordsToPixelCoords()  
-**Parameters:**  
-- **_x** (integer) — The frame’s X coordinate, usually returned by GetFrame.  
-- **_y** (integer) — The frame’s Y coordinate, usually returned by GetFrame.  
-
-Takes in the frame X/Y coordinates for a given sheet frame and returns the pixel coordinates for that frame. Typically used internally by PDS drawing methods.  Typically does not need to be called manually.
-
-
-
-
----
 
 ## .Cleanup()  
 
