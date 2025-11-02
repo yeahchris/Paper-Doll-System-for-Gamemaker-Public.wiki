@@ -1,9 +1,9 @@
 
 ## .ApplyTemplate() 
 **Parameters:**  
-- **_template** (string) — The name of the template to apply as a single word without spaces.  
+- **_template** (string) — The lookup key/name of the template to apply as a single word without spaces.  
 
-Applies a previously created template to the paper doll system.  
+Changes the template that the paper doll system is using. Initial template is chosen when the PDS constructor is called.
 
 
 
@@ -105,7 +105,7 @@ Returns the current animation number.
 
 ## .GetAnimationLength()
 **Parameters:**  
-- **_animation** (integer) — The animation to check.  
+- **_animation** (integer) — The animation number to check.  
 
 Returns the array_length of the animation.
 
@@ -125,7 +125,7 @@ Takes in an animation number (enumerator) and returns the name of that animation
 **Parameters:**  
 - **_animation** (real) — The animation number.  
 
-Takes in an animation number (enumerator), retrieves the animation struct, and sets that to be the current animation.  
+Takes in an animation number (use an enumerator), retrieves the animation struct, and sets that to be the current animation.  
 
 
 ---
