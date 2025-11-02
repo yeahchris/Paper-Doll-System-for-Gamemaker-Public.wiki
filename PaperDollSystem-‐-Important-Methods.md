@@ -101,6 +101,7 @@ Returns the current magnitude of the shake effect.
 
 Returns the current animation number.  
 
+---
 
 ## .GetAnimationLength()
 **Parameters:**  
