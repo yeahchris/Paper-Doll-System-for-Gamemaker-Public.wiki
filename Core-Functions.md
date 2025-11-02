@@ -46,7 +46,7 @@ Returns an empty animation struct. Used for building animations. Animation struc
 ## PDSVerifyAnimations()
 
 **Parameters:**  
-**_array**  The array of animations to check.
+- **_array**  The array of animations to check.
 
 Checks for data entry errors in animation arrays.  
 
