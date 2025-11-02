@@ -1,7 +1,4 @@
 ---
-
-## 🧠 Example Usage
-
 ### Game Start
 ```gml
 // Set up a sheet template
@@ -16,6 +13,8 @@ global.PDSAnimations[ANIM.WALKRIGHT] = new PDSAnimation("Walk Right");
 global.PDSAnimations[ANIM.WALKRIGHT].framenumber = [64,65,66,67,68,69];
 global.PDSAnimations[ANIM.WALKRIGHT].xscale =      [1,1,1,1,1,1];
 global.PDSAnimations[ANIM.WALKRIGHT].duration =    [135,135,135,135,135,135];
+
+PDSVerifyAnimations(global.PDSAnimations);
 
 ```
 
