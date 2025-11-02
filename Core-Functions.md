@@ -2,7 +2,7 @@
 
 ---
 
-## Function : AddPDSTemplate()
+## AddPDSTemplate()
 
 **Parameters:**  
 - **_key** (string) — A one-word key for storing/retrieving the template. Will be used as a key to identify and retrieve the template. No spaces.  
@@ -19,7 +19,7 @@ Adds a new sheet template that you can use for a paper doll system. Can be appli
 
 ---
 
-## Function : PDSAnimation()
+## PDSAnimation()
 
 **Parameters:**  
 _name  
@@ -32,7 +32,7 @@ Returns an empty animation struct with the following variables:
 
 ---
 
-## Function : PDSVerifyAnimations()
+## PDSVerifyAnimations()
 
 **Parameters:**  
 **_array**  
@@ -42,7 +42,7 @@ Checks for data entry errors in animation arrays.
 
 ---
 
-## Function : PaperDollSystem() constructor
+## PaperDollSystem() constructor
 
 Returns a new Paper Doll System. The paper doll system has a variety of static methods for issuing commands to the paper doll system. See individual methods' descriptions for details.  
 
