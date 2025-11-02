@@ -1,11 +1,4 @@
 
-
----
-
-# 🧠 PaperDollSystem Static Methods
-
----
-
 ## .ApplyTemplate() 
 **Parameters:**  
 - **_template** (string) — The name of the template to apply as a single word without spaces.  
