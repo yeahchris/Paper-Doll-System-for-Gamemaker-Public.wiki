@@ -30,7 +30,7 @@ Takes in the frame X/Y coordinates for a given sheet frame and returns the pixel
 **Parameters:**  
 _animation  
 
-Returns the current animation’s struct.
+Returns the specified animation’s struct.
 
 **Parameter Details:**  
 - **_animation** (real) — The animation number.  
