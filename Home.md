@@ -1,7 +1,9 @@
 Welcome! This page will have a brief overview of the overall design of the system.
 
 ---
-You're probably looking for the actual documentation. If so, look over here --------------------------------->
+### You're probably looking for the actual documentation. If so, look over here 
+### -------------------------------------------------------------------------------------------------------->
+
 ---
 
 My paper doll system is a prototype struct/method based paper doll animation system made for Gamemaker.
