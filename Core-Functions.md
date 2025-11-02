@@ -35,7 +35,7 @@ Returns a new Paper Doll System. The paper doll system has a variety of static m
 **Parameters:**  
 _name  
 
-Returns an empty animation struct with the following variables:  
+Returns an empty animation struct. Used for building animations. Animation structs contain the following variables the following variables:  
 - **framenum** (array) — an array of numbered frames for the animation.  
 - **xscale** (array) — an array of xscales for the frame (1 to draw it normally, -1 to mirror it).  
 - **duration** (array) — an array of numbers indicating the amount of time to show that frame for. Duration can be set either in frames or milliseconds (determined by the sheet template assigned to the paper doll system).  
