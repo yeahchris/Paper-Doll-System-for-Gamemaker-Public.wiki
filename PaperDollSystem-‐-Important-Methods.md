@@ -109,6 +109,12 @@ Returns the current magnitude of the shake effect.
 Returns the current animation number.  
 
 
+## .GetAnimationLength()
+**Parameters:**  
+- **_animation** (integer) — The animation to check.  
+
+Returns the array_length of the animation.
+
 ---
 
 ## .GetAnimationName()  
@@ -198,6 +204,13 @@ Sets the __currentframe (equivalent to image_index for the paper doll system) to
 
 ---
 
+
+## .GetCurrentFrame()  
+
+Returns the __currentframe of the current animation.  
+
+
+---
 
 
 ## .Cleanup()  
