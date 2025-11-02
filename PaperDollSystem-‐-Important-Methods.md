@@ -191,7 +191,7 @@ Animates the paper doll system. Should be called once per frame to animate.
 
 ## .SetCurrentFrame()  
 **Parameters:**  
-- **_frame** (real) — The frame number to set as current.  
+- **_frame** (integer) — The frame number to set as current.  
 
 Sets the __currentframe (equivalent to image_index for the paper doll system) to the specified number.  
 
