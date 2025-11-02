@@ -55,9 +55,9 @@ Clears the sprite at a given index without deleting the slot. Use this if you ar
 
 ## .GetSpriteAtIndex()
 **Parameters:**  
-- **_index** (integer) — The index to check. Returns 0 for an empty slot, undefined if the slot exceeds array length.  
+- **_index** (integer) — The index to check. 
 
-Returns the sprite at a given index.  
+Returns the sprite at a given index. Returns 0 for an empty slot, undefined if the slot exceeds array length.  
 
 
 ---
