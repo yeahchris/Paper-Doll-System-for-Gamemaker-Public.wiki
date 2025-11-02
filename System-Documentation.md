@@ -55,7 +55,10 @@ pds.SetAnimation(ANIM.WALKRIGHT);
 pds.DrawSelf();
 pds.Animate();
 ```
-
+### Object Cleanup Event
+```gml
+pds.Cleanup();
+```
 
 ---
 
