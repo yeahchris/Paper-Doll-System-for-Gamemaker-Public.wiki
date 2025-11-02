@@ -19,7 +19,7 @@ Adds a new sheet template that you can use for a paper doll system. Can be appli
 
 ---
 
-## PDSAnimation()
+## PDSAnimation() constructor
 
 **Parameters:**  
 _name  
