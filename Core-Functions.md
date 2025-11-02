@@ -17,7 +17,19 @@ Adds a new sheet template that you can use for a paper doll system. Can be appli
 
 
 
+
 ---
+
+## PaperDollSystem() constructor
+
+Returns a new Paper Doll System. The paper doll system has a variety of static methods for issuing commands to the paper doll system. See individual methods' descriptions for details.  
+
+**Parameters:**  
+- **_template_key** (string) — The sheet template for the Paper Doll System to use.  
+
+
+---
+
 
 ## PDSAnimation() constructor
 
@@ -38,17 +50,6 @@ Returns an empty animation struct with the following variables:
 **_array**  
 
 Checks for data entry errors in animation arrays.  
-
-
----
-
-## PaperDollSystem() constructor
-
-Returns a new Paper Doll System. The paper doll system has a variety of static methods for issuing commands to the paper doll system. See individual methods' descriptions for details.  
-
-**Parameters:**  
-- **_template_key** (string) — The sheet template for the Paper Doll System to use.  
-
 
 
 
