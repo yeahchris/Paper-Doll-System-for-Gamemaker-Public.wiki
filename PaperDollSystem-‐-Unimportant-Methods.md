@@ -1,10 +1,4 @@
 
----
-
-# 🧠 PaperDollSystem Static Methods
-
----
-
 
 
 ## .GetFrame()
