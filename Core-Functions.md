@@ -33,7 +33,7 @@ Returns a new Paper Doll System. The paper doll system has a variety of static m
 ## PDSAnimation() constructor
 
 **Parameters:**  
-_name  
+- **_name** (string)  The name of the animation as a string.
 
 Returns an empty animation struct. Used for building animations. Animation structs contain the following variables the following variables:  
 - **framenum** (array) — an array of numbered frames for the animation.  
@@ -46,7 +46,7 @@ Returns an empty animation struct. Used for building animations. Animation struc
 ## PDSVerifyAnimations()
 
 **Parameters:**  
-**_array**  
+**_array**  The array of animations to check.
 
 Checks for data entry errors in animation arrays.  
 
