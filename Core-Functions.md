@@ -12,8 +12,7 @@
 - **_sheet_width** (integer) — The width (in frames) for a given row on the sprite sheet.  
 - **_uses_milliseconds** (boolean) — Controls whether the paper doll system will use milliseconds or game frames for a frame's duration when reading an animation struct. True/False.  
 
-Adds a new sheet template that you can use for a paper doll system. Can be applied to a paper doll system either when you create one or by calling the ApplyTemplate method afterward.  
-
+Adds a new sheet template that you can use for a paper doll system. Applied to a paper doll system when you create one. Can also be changed later by calling the ApplyTemplate method.
 
 
 
