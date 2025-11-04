@@ -1,6 +1,6 @@
 ---
 ### Game Start
-
+```gml
 // Define an animation
 enum ANIM {
     WALKRIGHT
@@ -13,7 +13,7 @@ global.PDSAnimations[ANIM.WALKRIGHT].duration =    [135,135,135,135,135,135];
 
 PDSVerifyAnimations(global.PDSAnimations);
 
-```gml
+
 // Set up a sheet template
 AddPDSTemplate("MyTemplate",global.PDSAnimations, 64, 64, 16, true);
 
