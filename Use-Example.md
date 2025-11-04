@@ -1,8 +1,5 @@
 ---
 ### Game Start
-```gml
-// Set up a sheet template
-AddPDSTemplate("MyTemplate",global.PDSAnimations, 64, 64, 16, true);
 
 // Define an animation
 enum ANIM {
@@ -15,6 +12,11 @@ global.PDSAnimations[ANIM.WALKRIGHT].xscale =      [1,1,1,1,1,1];
 global.PDSAnimations[ANIM.WALKRIGHT].duration =    [135,135,135,135,135,135];
 
 PDSVerifyAnimations(global.PDSAnimations);
+
+```gml
+// Set up a sheet template
+AddPDSTemplate("MyTemplate",global.PDSAnimations, 64, 64, 16, true);
+
 
 ```
 
