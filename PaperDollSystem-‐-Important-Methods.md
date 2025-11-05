@@ -1,218 +1,216 @@
+---
 
-## .ApplyTemplate() 
-**Parameters:**  
-- **_template** (string) — The lookup key/name of the template to apply as a single word without spaces.  
+### **.ApplyTemplate()**
 
-Changes the template that the paper doll system is using. Initial template is chosen when the PDS constructor is called.
+| Parameter | Type |
+|------------|------|
+| _template | string |
 
-
-
+Changes the template that the paper doll system is using. The initial template is chosen when the PDS constructor is called.
 
 ---
 
+### **.AddSprite()**
 
-## .AddSprite() 
-**Parameters:**  
-- **_sprite** (asset) — The sprite asset for the system to add.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
 
-Adds a new sprite for the paper doll system to draw on top of all existing sprites.  
-
----
-
-## .RemoveSprite()  
-**Parameters:**  
-- **_sprite** (asset) — The sprite to remove.  
-
-Removes the first instance of a given sprite and deletes its slot. Use if you're not using static indexes for paper doll layers.  
+Adds a new sprite for the paper doll system to draw on top of all existing sprites.
 
 ---
 
-## .ContainsSprite()
-**Parameters:**  
-- **_sprite** (asset) — The sprite to check.  
+### **.RemoveSprite()**
 
-Returns true if the specified sprite is already being drawn by the paper doll system.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
 
-
----
-
-## .AddSpriteAtIndex()  
-**Parameters:**  
-- **_sprite** (asset) — The sprite to add.  
-- **_index** (integer) — The index to add it at.  
-
-Adds a sprite at a specified index for the paper doll system to draw. Sprites at higher indexes will be drawn on top of sprites at lower indexes. Will overwrite an existing sprite at that index if it is already in use. Useful if you want pre-defined equipment "slots."  
+Removes the first instance of a given sprite and deletes its slot. Use if you're not using static indexes for paper doll layers.
 
 ---
 
-## .ClearSpriteAtIndex()  
-**Parameters:**  
-- **_index** (integer) — The index to clear.  
+### **.ContainsSprite()**
 
-Clears the sprite at a given index without deleting the slot. Use this if you are using index-based slots for paper doll layers.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
 
----
-
-## .GetSpriteAtIndex()
-**Parameters:**  
-- **_index** (integer) — The index to check. 
-
-Returns the sprite at a given index. Returns 0 for an empty slot, undefined if the slot exceeds array length.  
-
+Returns true if the specified sprite is already being drawn by the paper doll system.
 
 ---
 
-## .SetShake()
-**Parameters:**  
-- **_bool** (boolean) — True to enable shake, False to disable it.  
+### **.AddSpriteAtIndex()**
 
-Used to toggle the shake effect.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
+| _index | integer |
 
----
-
-## .GetShake()  
-
-Returns true if the shake effect is currently enabled, false if it is not.  
-
+Adds a sprite at a specified index for the paper doll system to draw. Sprites at higher indexes will be drawn on top of sprites at lower indexes. Will overwrite an existing sprite at that index if it is already in use. Useful if you want pre-defined equipment "slots."
 
 ---
 
+### **.ClearSpriteAtIndex()**
 
-## .SetShakeMagnitude()
-**Parameters:**  
-- **_magnitude** (real) — The strength of the shake. Recommended: 1.  
+| Parameter | Type |
+|------------|------|
+| _index | integer |
 
-Sets the magnitude of the shake effect that will be used when the SetShake method is active.  
-
-
-
-
+Clears the sprite at a given index without deleting the slot. Use this if you are using index-based slots for paper doll layers.
 
 ---
 
-## .GetShakeMagnitude()
+### **.GetSpriteAtIndex()**
 
-Returns the current magnitude of the shake effect.  
+| Parameter | Type |
+|------------|------|
+| _index | integer |
 
----
-
-
-## .GetCurrentAnimation()  
-
-Returns the current animation number.  
+Returns the sprite at a given index. Returns 0 for an empty slot, undefined if the slot exceeds array length.
 
 ---
 
-## .GetAnimationLength()
-**Parameters:**  
-- **_animation** (integer) — The animation number to check.  
+### **.SetShake()**
+
+| Parameter | Type |
+|------------|------|
+| _bool | boolean |
+
+Used to toggle the shake effect.
+
+---
+
+### **.GetShake()**
+
+Returns true if the shake effect is currently enabled, false if it is not.
+
+---
+
+### **.SetShakeMagnitude()**
+
+| Parameter | Type |
+|------------|------|
+| _magnitude | real |
+
+Sets the magnitude of the shake effect that will be used when the SetShake method is active.
+
+---
+
+### **.GetShakeMagnitude()**
+
+Returns the current magnitude of the shake effect.
+
+---
+
+### **.GetCurrentAnimation()**
+
+Returns the current animation number.
+
+---
+
+### **.GetAnimationLength()**
+
+| Parameter | Type |
+|------------|------|
+| _animation | integer |
 
 Returns the array_length of the animation.
 
 ---
 
-## .GetAnimationName()  
-**Parameters:**  
-- **_animation** (real) — The animation number (enumerator).  
+### **.GetAnimationName()**
 
-Takes in an animation number (enumerator) and returns the name of that animation as a string.  
+| Parameter | Type |
+|------------|------|
+| _animation | real |
 
-
----
-
-
-## .SetAnimation()
-**Parameters:**  
-- **_animation** (real) — The animation number.  
-
-Takes in an animation number (use an enumerator), retrieves the animation struct, and sets that to be the current animation.  
-
+Takes in an animation number (enumerator) and returns the name of that animation as a string.
 
 ---
 
-## .SetPaletteSwap()  
-**Parameters:**  
-- **_sprite** (asset) — The sprite to apply the palette swap to.  
-- **_palette_sprite** (asset) — The palette sprite to use for the swap.  
-- **_index** (integer) — The number of pixels into the palette sprite to offset.  
+### **.SetAnimation()**
 
-Specifies a palette swap for the given sprite.  
+| Parameter | Type |
+|------------|------|
+| _animation | real |
 
-
+Takes in an animation number (use an enumerator), retrieves the animation struct, and sets that to be the current animation.
 
 ---
 
-## .RemovePaletteSwap()  
-**Parameters:**  
-- **_sprite** (asset) — The sprite whose palette swap should be removed.  
+### **.SetPaletteSwap()**
 
-Removes the palette swap from the specified sprite.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
+| _palette_sprite | asset |
+| _index | integer |
 
-
-
----
-
-## .DrawSelf()
-
-Draws the paper doll system at the calling instance’s X and Y coordinates using default draw parameters (image_xscale, image_yscale, image_blend, image_alpha).  
-
+Specifies a palette swap for the given sprite.
 
 ---
 
-## .DrawSelfExt()  
-**Parameters:**  
-- **_x** (real) — X coordinate at which to draw the paper doll system.  
-- **_y** (real) — Y coordinate at which to draw the paper doll system.  
-- **_xscale** (real) — Horizontal scale multiplier (.5 for half-width, 2 for double-width).  
-- **_yscale** (real) — Vertical scale multiplier (.5 for half-height, 2 for double-height).  
-- **_angle** (real) — Rotation in degrees.  
-- **_color** (constant colour) — The color used to blend with the sprite (c_white for normal).  
-- **_alpha** (real) — The alpha transparency, from 0 (invisible) to 1 (opaque).  
+### **.RemovePaletteSwap()**
 
-Draws the paper doll system, allowing you to pass custom draw values.  
+| Parameter | Type |
+|------------|------|
+| _sprite | asset |
 
-
+Removes the palette swap from the specified sprite.
 
 ---
 
-## .AnimationEnd() 
+### **.DrawSelf()**
 
-Returns true on the frame when the animation completes if the current animation has more than one frame. Otherwise, returns false.  
-
-
----
-
-## .Animate()  
-
-Animates the paper doll system. Should be called once per frame to animate.  
-
+Draws the paper doll system at the calling instance’s X and Y coordinates using default draw parameters (image_xscale, image_yscale, image_blend, image_alpha).
 
 ---
 
-## .SetCurrentFrame()  
-**Parameters:**  
-- **_frame** (integer) — The frame number to set as current.  
+### **.DrawSelfExt()**
 
-Sets the __currentframe (equivalent to image_index for the paper doll system) to the specified number.  
+| Parameter | Type |
+|------------|------|
+| _x | real |
+| _y | real |
+| _xscale | real |
+| _yscale | real |
+| _angle | real |
+| _color | constant colour |
+| _alpha | real |
 
+Draws the paper doll system, allowing you to pass custom draw values.
 
 ---
 
+### **.AnimationEnd()**
 
-## .GetCurrentFrame()  
-
-Returns the __currentframe of the current animation.  
-
+Returns true on the frame when the animation completes if the current animation has more than one frame. Otherwise, returns false.
 
 ---
 
+### **.Animate()**
 
-## .Cleanup()  
+Animates the paper doll system. Should be called once per frame to animate.
 
-Cleans up the paper doll system. Should be called before deleting the object.  
+---
 
+### **.SetCurrentFrame()**
 
+| Parameter | Type |
+|------------|------|
+| _frame | integer |
 
+Sets the `__currentframe` (similar to `image_index` for the paper doll system, but an integer) to the specified number.
 
+---
 
+### **.GetCurrentFrame()**
 
+Returns the `__currentframe` of the current animation.
+
+---
+
+### **.Cleanup()**
+
+Cleans up the paper doll system. Should be called before deleting the object.
