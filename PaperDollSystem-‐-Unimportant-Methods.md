@@ -1,49 +1,38 @@
+### **.GetFrame()**
 
+| Parameter | Type |
+|------------|------|
+| _framenum | integer |
 
-
-## .GetFrame()
-**Parameters:**  
-- **_framenum** (integer) — The frame number.  
-
-Takes in a frame number (counted left to right, top to bottom) and returns the X and Y coordinates (in frames) for that frame.  Typically does not need to be called manually.
-
+Takes in a frame number (counted left to right, top to bottom) and returns the X and Y coordinates (in frames) for that frame. Typically does not need to be called manually.
 
 ---
 
+### **.FrameCoordsToPixelCoords()**
 
+| Parameter | Type |
+|------------|------|
+| _x | integer |
+| _y | integer |
 
-## .FrameCoordsToPixelCoords()  
-**Parameters:**  
-- **_x** (integer) — The frame’s X coordinate, usually returned by GetFrame.  
-- **_y** (integer) — The frame’s Y coordinate, usually returned by GetFrame.  
-
-Takes in the frame X/Y coordinates for a given sheet frame and returns the pixel coordinates for that frame. Typically used internally by PDS drawing methods.  Typically does not need to be called manually.
-
-
-
+Takes in the frame X/Y coordinates for a given sheet frame and returns the pixel coordinates for that frame. Typically used internally by PDS drawing methods. Typically does not need to be called manually.
 
 ---
 
+### **.GetAnimationStruct()**
 
+| Parameter | Type |
+|------------|------|
+| _animation | real |
 
-## .GetAnimationStruct()  
-**Parameters:**  
-_animation  
-
-Returns the specified animation’s struct.
-
-**Parameter Details:**  
-- **_animation** (real) — The animation number.  
-
+Returns the specified animation’s struct. Doesn't typically need to be called, but potentially useful if you want to, say, edit an animation during runtime.
 
 ---
 
-## .MillisecondstoGameFrames()  
-**Parameters:**  
-- **_milliseconds** (real) — The duration in milliseconds to convert.  
+### **.MillisecondstoGameFrames()**
+
+| Parameter | Type |
+|------------|------|
+| _milliseconds | real |
 
 Converts milliseconds to game frames. Used internally by the paper doll system when using templates that time animations in milliseconds. Typically does not need to be called manually.
-
-
-
----
