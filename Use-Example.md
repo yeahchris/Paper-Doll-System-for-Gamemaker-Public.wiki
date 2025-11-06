@@ -21,7 +21,7 @@ AddPDSTemplate("MyTemplate",global.PDSAnimations, 64, 64, 16, true);
 ```
 
 ---
-## Object Setup
+### Object Setup
 Assign your object a sprite. The sprite should be the same height/width as a template frame. Use this sprite to set up an appropriate collision mask and sprite origin. Currently the paper doll system will use the values of your assigned sprite's origin when drawing itself.
 
 Example:
