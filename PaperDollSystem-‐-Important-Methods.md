@@ -103,6 +103,17 @@ Returns the current magnitude of the shake effect.
 
 ---
 
+
+### **.SetAnimation()**
+
+| Parameter | Type |
+|------------|------|
+| _animation | real |
+
+Takes in an animation number (use an enumerator), retrieves the animation struct, and sets that to be the current animation.
+
+---
+
 ### **.GetCurrentAnimation()**
 
 Returns the current animation number.
@@ -126,16 +137,6 @@ Returns the array_length of the animation.
 | _animation | real |
 
 Takes in an animation number (enumerator) and returns the name of that animation as a string.
-
----
-
-### **.SetAnimation()**
-
-| Parameter | Type |
-|------------|------|
-| _animation | real |
-
-Takes in an animation number (use an enumerator), retrieves the animation struct, and sets that to be the current animation.
 
 ---
 
