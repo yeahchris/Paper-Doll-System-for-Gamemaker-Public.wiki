@@ -19,8 +19,9 @@ Animations can all go into the same array, or you can separate animations out by
 
 To set the system up you must first:
 
-- Define a sheet template by calling the AddPDSTemplate() function.
+
 - Define one or more animations within an array using the PDSAnimation() constructor, and adding frame/xscale/frame duration information for each.
+- Define a sheet template by calling the AddPDSTemplate() function, assigning it an animation array to use.
 - Create a paper doll system by calling the PaperDollSystem() constructor, and assign it the template.
 - Use the methods on the PaperDollSystem constructor to send commands to the paper doll system, including: adding/removing sprites, getting or setting the current animation, checking details about the current animation to advise the logic of your game object or state machine, etc.
 
