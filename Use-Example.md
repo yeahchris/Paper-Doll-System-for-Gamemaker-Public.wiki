@@ -15,6 +15,7 @@ PDSVerifyAnimations(global.PDSAnimations);
 
 
 // Set up a sheet template
+// Example shows a sheet template for a sprite sheet with 64x64 pixel frames, 16 frames per row.
 AddPDSTemplate("MyTemplate",global.PDSAnimations, 64, 64, 16, true);
 
 
